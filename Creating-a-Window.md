@@ -1,7 +1,8 @@
 # Creating A Window
 
 
-* So , every program has a start . Usually this is creating a window . The window is everything in a program . Whenever you open Youtube on the phone , or any mobile , console , PC application , a window appears
+* So , every program has a start . Usually this is creating a window . The window is everything in a program . Whenever you open Youtube on the phone , or any mobile , console , PC application , a window appears . Now you will create a window . So , to start , you have to type in this 
+
 `#define OLC_PGE_APPLICATION`
 
 *This imports the **OLC_PGE_APPLICATION** , which gives us the permission , to create anything that the **olcPixelGameEngine** includes .
