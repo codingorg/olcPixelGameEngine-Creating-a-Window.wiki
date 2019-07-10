@@ -1,6 +1,5 @@
-# *****
-Creating A Window
-*****
+# Creating A Window
+
 
 * So , every program has a start . Usually this is creating a window . The window is everything in a program . Whenever you open Youtube on the phone , or any mobile , console , PC application , a window appears
 `#define OLC_PGE_APPLICATION`
