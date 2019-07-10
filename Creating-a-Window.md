@@ -4,8 +4,12 @@
 
 `#define OLC_PGE_APPLICATION`
 
-* After this , we may proceed to include all of the items that you are willing to include .
-This requires to include the olcPixelGameEngine.h .
+*This makes sure everything is loaded in .
+
+Okay , the next step requires you to find the **olcConsoleGameEngine.h** file , copy it and paste it into the folder in which your **.cpp** is saved . 
+
+* After , we may proceed to include all of the items that you are willing to include .
+This requires to include the **olcPixelGameEngine.h** .
 
 After this , proceed to creating a class
 
